@@ -1,5 +1,6 @@
-Goal for this sprint was to setup a database to store user information/data and to implement the Auth0 API for user login/logout. 
+Goal for this sprint was to setup a database to store user information/data and to implement the Auth0 API for user login/logout. And to continue to work on issues/bugs and research for possibly more features that our users would need. 
 Successfully implemented these features
+__________________________________________________________________________________________________________________________________________________
 - Login/Logout
 - Auth0 API 
 - Generate user tokens and access tokens for access to the main app. 
