@@ -1,14 +1,14 @@
-Welcome to the SmartMoney wiki!
-SmartMoney is a budgeting app built using Expo and React Native. It helps users track their income and expenses, offering clear visualizations and insights to manage their finances better.
+# Welcome to the SmartMoney wiki!
+## SmartMoney is a budgeting app built using Expo and React Native. It helps users track their income and expenses, offering clear visualizations and insights to manage their finances better.
 
-SmartMoney Members:
+## SmartMoney Members:
 * Paul Yoon
 * Oleh Korobeyko
 * Griffin Dickson
 * Paarth Desai
 * Kenyon Taylor
 
-Technology Stack:
+## Technology Stack:
 * React Native
 * Expo
 * Auth0 
