@@ -1,7 +1,7 @@
 # Home Page
 * [[Home]]
 
-# Sprint Plans
+# Sprint Plans / Retrospective
 * [[Sprint 1]]
 * [[Sprint 2]]
 * [[Sprint 3]]
