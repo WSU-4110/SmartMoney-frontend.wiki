@@ -1,0 +1,1 @@
+First sprint plan was to get a bare bones framework/layout to give our users a simple ui to work with in the beginning. Focusing on getting the different tabs setup regardless of functionality and bugs. Just to show an idea of how our app would look like. 
