@@ -7,5 +7,7 @@ Participants
 - Griffin
 
 Discuss future plans for SmartMoney.
+
 Research different features and API's that can be utilized for our project.
+
 Focus on researching and using React Native and Expo. 
