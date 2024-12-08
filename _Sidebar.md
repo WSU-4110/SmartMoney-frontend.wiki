@@ -6,11 +6,6 @@
 * [[Sprint 2]]
 * [[Sprint 3]]
 
-# Backlogs for Sprints 
-* [[Sprint 1 Backlog]]
-* [[Sprint 2 Backlog]]
-* [[Sprint 3 Backlog]]
-
 # Scrum Meetings
 * [[Scrum Meeting #1]]
 * [[Scrum Meeting #2]]
