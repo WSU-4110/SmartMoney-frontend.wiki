@@ -1,7 +1,7 @@
 **Participants**: Paarth, Oleg, Paul, Griffin, Kenyon
 
 Sprint 3 presentation finally showed off the Plaid API integration, which was the main selling point of our app to connect to the user bank accounts to show them actual history of spending and money coming into the account. Still needs refinement which will be finished by the final presentation.
-Group needs to start identifying bugs and fixing them. 
+Group needs to start identifying bugs and fixing them. Presentation 3 was better than expected and hope to show off a complete and final product by the time of our last presentation.
 
 ### What went well:
 * Successful integration of the dropdown and bug reporting feature.
