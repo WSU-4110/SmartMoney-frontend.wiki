@@ -1,7 +1,5 @@
 **Participants**: Paarth, Oleg, Paul, Griffin, Kenyon
 
-**Discussion Points:**
-
 ### What went well:
 * Smooth project setup and repository creation.
 
