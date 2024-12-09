@@ -1,6 +1,6 @@
 **Participants**: Paarth, Oleg, Paul, Griffin, Kenyon
 
-The presentation went over very well, TA suggested that we work on the main highlight feature which was to implement the Plaid API and to create budgeting features. The app itself right now is just for looks and has no actual functionalities yet. 
+Presented the main sprint 2 item which was to implement working budgeting features and most importantly the secure login/logout of the app using Auth0 API and features. Now that users can now login and logout, we can save each unique users data to the auth0 dashboard and database.
 
 ### What went well:
 * Progress on login/signup and Budget Planner features.
