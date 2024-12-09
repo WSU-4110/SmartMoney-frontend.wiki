@@ -1,4 +1,5 @@
 **Participants**: Paarth, Oleg, Paul, Griffin, Kenyon
+
 The presentation went over very well, TA suggested that we work on the main highlight feature which was to implement the Plaid API and to create budgeting features. The app itself right now is just for looks and has no actual functionalities yet. 
 
 ### What went well:
