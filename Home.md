@@ -6,7 +6,7 @@ SmartMoney is a budgeting app built using Expo and React Native. It helps users 
 * Oleh Korobeyko - olehbohdan
 * Griffin Dickson - hi1314
 * Paarth Desai - paarth-desai
-* Kenyon Taylor
+* Kenyon Taylor - Coiny55
 
 ## Technology Stack:
 * React Native
