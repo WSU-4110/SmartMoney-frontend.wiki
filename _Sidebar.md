@@ -6,8 +6,8 @@
 * [[Sprint 1 Retrospective]]
 * [[Sprint 2]]
 * [[Sprint 2 Retrospective]]
-* [[Sprint 3 Retrospective]]
 * [[Sprint 3]]
+* [[Sprint 3 Retrospective]]
 
 # Sprint Backlogs
 * [[Sprint 1 Backlog]]
