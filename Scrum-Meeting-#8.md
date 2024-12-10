@@ -6,4 +6,4 @@ Participants
 - Kenyon
 - Griffin
 * Updated more of our features to work on for the sprint 2 presentation.
-* Discussed on assignment 5.
+* Discussed on assignment 4.
