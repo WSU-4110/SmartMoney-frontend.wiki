@@ -1,4 +1,4 @@
-# Meeting #13 (11/19/2024)
+# Meeting #13 (11/23/2024)
 Participants
 - Oleh
 - Paul
