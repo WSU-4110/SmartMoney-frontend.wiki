@@ -2,10 +2,10 @@
 Participants
 - Oleh
 - Paul
-- Griffin
-- Kenyon 
 - Paarth
-__________________________________________________________________________________________________________________
-- 
-- 
-- 
+- Kenyon
+- Griffin
+
+Discussed issues with the implementation of the budgeting branch.
+
+Discussed issues with unit tests, jest, and CI.
