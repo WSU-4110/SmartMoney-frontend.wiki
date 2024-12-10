@@ -1,4 +1,4 @@
-# Meeting #10 (10/31/2024)
+# Meeting #10 (10/29/2024)
 Participants
 - Oleh
 - Paul
